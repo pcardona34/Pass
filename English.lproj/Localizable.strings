@@ -1,0 +1,37 @@
+/* Localizable strings for Pass */
+
+/* MyDelegate */
+"Info Panel..." = "Info Panel...";
+"Help..." = "Help...";
+"Info..." = "Info...";
+"Search..." = "Search...";
+"New..." = "New...";
+"Quit" = "Quit";
+
+/* ListController */
+"Available Keys" = "Available Keys";
+"Loading..." = "Loading...";
+"Edit..." = "Edit...";
+"Password..." = "Password...";
+"Close" = "Close";
+
+/* New */
+"New Password" = "New Password";
+"New Key:" = "New Key:";
+"Create" = "Create";
+"Cancel" = "Cancel";
+
+/* Search */
+"Search a key" = "Search a key";
+"Key:" = "Key:";
+"Search" = "Search";
+/* "Cancel" = "Cancel";  */
+
+/* PassTask */
+"Edit password for key %@" = "Edit password for key %@";
+"Show password for key %@" = "Show password for key %@";
+"Create password for key %@" = "Create password for key %@";
+"Unknown action for key %@" = "Unknown action for key %@";
+"A Helper is missing" = "A Helper is missing";
+"The expected helpers were not not found." = "The expected helpers were not not found.";
+
